@@ -1,0 +1,20 @@
+name: Negril Lighthouse FCRM Lab
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  run-lab:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run the lab in the cloud
+        run: python negril_lighthouse_fcrm_lab.py --out workpapers
+      - name: Publish workpapers
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: negril-lighthouse-workpapers
+          path: workpapers/
