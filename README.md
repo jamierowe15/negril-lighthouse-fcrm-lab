@@ -39,7 +39,7 @@ It runs in about one second, prints every test result, and writes a full set of 
 It also runs in the cloud on every push through **GitHub Actions**. Open the **Actions** tab and download the
 `negril-lighthouse-workpapers` artifact.
 
-## 🔹 The engagement, end to end
+## 🧭 The engagement, end to end
 | Phase | What happens |
 |---|---|
 | 1. Planning | Builds a simulated FCRM estate in SQLite: 423 clients, 6,000+ transactions, a fictional watchlist, 40 ISO 20022 `pacs.008` payments, users and entitlements, a change log, a gifts & entertainment register and a legacy Excel VBA macro. Writes the risk & control matrix. |
@@ -69,7 +69,7 @@ It also runs in the cloud on every push through **GitHub Actions**. Open the **A
 | ITGC-02 | ITGC - change | Approved, independent ticket before any rule change | ITGC standard |
 | CODE-01 | End-user computing | Legacy VBA macro read, parsed and re-performed in Python | LCTR |
 
-## 🔹 What the lab finds
+## 🔎 What the lab finds
 The simulated platform has realistic defects seeded in it. The baseline test run raises **16 findings (9 High)**, for example:
 - A large-cash rule that misses deposits of **exactly** CAD 10,000. It traces back to an **unapproved configuration change**.
 - A 24-hour rule that groups by calendar day, so structuring split across midnight gets through.
@@ -80,7 +80,7 @@ The simulated platform has realistic defects seeded in it. The baseline test run
 After remediation and retest, **14 findings close as validated**. Two stay open on management action plans, because
 historical late filings and missed approvals can't be undone.
 
-## 🔹 Workpapers produced
+## 📂 Workpapers produced
 ```
 negril_workpapers/
   engagement_report.md          executive summary, dashboard, findings, escalations, control-partner memo
@@ -94,14 +94,14 @@ negril_workpapers/
   results.json  self_tests.txt
 ```
 
-## 🔹 Options
+## 🎛️ Options
 ```
 python negril_lighthouse_fcrm_lab.py --out my_folder   # choose the workpaper folder
 python negril_lighthouse_fcrm_lab.py --seed 7          # different simulated data
 python negril_lighthouse_fcrm_lab.py --init-repo       # write README, .gitignore and the CI workflow
 ```
 
-## 🖼️ Skills demonstrated
+## 🎯 Skills demonstrated
 **SQL:** self-joins for rolling windows, CTEs for FX conversion, population-to-report reconciliations |
 **Python:** XML and VBA parsing, fuzzy matching, analytics, unittest |
 **Control testing:** TOD/TOE, sampling, re-performance, root cause, finding follow-up |
