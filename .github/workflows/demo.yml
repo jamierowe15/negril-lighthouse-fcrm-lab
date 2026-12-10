@@ -1,0 +1,42 @@
+name: Demo
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore: [".github/assets/**", "README.md"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: demo
+  cancel-in-progress: true
+
+jobs:
+  record:
+    name: Run the lab and record the output
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run the lab and capture the output
+        shell: bash
+        run: |
+          {
+            echo '$ python negril_lighthouse_fcrm_lab.py'
+            python negril_lighthouse_fcrm_lab.py 2>&1 | grep -E 'Control Testing Lab v|PHASE [0-9]|Customers:|\[PASS +\]|Finished'
+          } > demo.log || true
+      - name: Draw the demo and update the README
+        run: python3 .github/scripts/render_demo.py demo.log "negril-lighthouse-fcrm-lab - live run"
+      - name: Commit the demo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .github/assets/demo.svg README.md
+          git diff --cached --quiet && exit 0
+          git commit -m "docs: refresh live demo [skip ci]"
+          git pull --rebase origin main && git push origin HEAD:main
