@@ -25,6 +25,7 @@ goes out, nobody notices until something runs aground. This lab checks that the 
 - [Options](#-options)
 - [Skills demonstrated](#-skills-demonstrated)
 - [Author](#-author)
+- [Architecture diagram](#-architecture-diagram)
 - [Roadmap](#-roadmap)
 - [License](#-license)
 <!-- polish:toc:end -->
@@ -114,6 +115,25 @@ python negril_lighthouse_fcrm_lab.py --init-repo       # write README, .gitignor
 
 > All data, names and watchlist entries are fictional. Thresholds are modelled on Canadian rules for learning only.
 > This project is not affiliated with any financial institution or regulator.
+
+<!-- polish:diagram -->
+## 🏗️ Architecture diagram
+
+```mermaid
+flowchart LR
+  subgraph EST["Simulated FCRM estate - SQLite"]
+    C[("423 clients, 6,000+ transactions")]
+    W[("Fictional watchlist")]
+    X[("ISO 20022 pacs.008 payments")]
+    E[("Users, entitlements, change log")]
+  end
+  P["1 Planning: risk and control matrix"] --> F["2 Fieldwork: design + operating effectiveness, 16 controls"]
+  EST -.-> F
+  F --> FI["3 Findings: condition, criteria, cause, effect, recommendation"]
+  FI --> FU["4 Follow-up: remediation tickets + retest"]
+  FU --> QA["5 QA: unit tests of the tester toolkit"]
+  QA --> WP[/"Workpapers + GitHub Actions artifact"/]
+```
 
 <!-- polish:roadmap -->
 ## 🗺️ Roadmap
