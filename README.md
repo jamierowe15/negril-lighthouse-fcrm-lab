@@ -14,6 +14,11 @@ and payment screening, client risk rating, regulatory reporting, FIU alert dispo
 It's named after the Negril Lighthouse in Jamaica. Monitoring and screening controls are a bank's lighthouse: if the light
 goes out, nobody notices until something runs aground. This lab checks that the light is on.
 
+<!-- polish:demo:start -->
+<p align="center"><img src=".github/assets/demo.svg" alt="Live run of this lab" width="90%"></p>
+<p align="center"><sub>Real output, recorded automatically by GitHub Actions on every change (<a href=".github/workflows/demo.yml">demo workflow</a>)</sub></p>
+<!-- polish:demo:end -->
+
 <!-- polish:toc:start -->
 ## 📑 Contents
 

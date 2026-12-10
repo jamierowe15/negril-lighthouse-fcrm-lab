@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="646" viewBox="0 0 980 646" role="img" aria-label="negril-lighthouse-fcrm-lab - live run">
+<style>.l{opacity:0;animation:s .2s ease-out forwards}@keyframes s{to{opacity:1}}text{font-family:Consolas,"DejaVu Sans Mono",Menlo,monospace;font-size:13.5px;white-space:pre}</style>
+<rect width="980" height="646" rx="10" fill="#0d1117"/>
+<rect width="980" height="34" rx="10" fill="#161b22"/><rect y="24" width="980" height="10" fill="#161b22"/>
+<circle cx="20" cy="17" r="6" fill="#ff5f56"/><circle cx="40" cy="17" r="6" fill="#ffbd2e"/><circle cx="60" cy="17" r="6" fill="#27c93f"/>
+<text x="490" y="22" text-anchor="middle" fill="#8b949e" font-size="13">negril-lighthouse-fcrm-lab - live run</text>
+<text class="l" x="20" y="60" xml:space="preserve" style="animation-delay:0.30s"><tspan fill="#7ee787">$</tspan><tspan fill="#e6edf3" font-weight="700"> python negril_lighthouse_fcrm_lab.py</tspan></text>
+<text class="l" x="20" y="81" xml:space="preserve" style="animation-delay:0.48s"><tspan fill="#c9d1d9"> Negril Lighthouse FCRM Control Testing Lab v1.0.0</tspan></text>
+<text class="l" x="20" y="102" xml:space="preserve" style="animation-delay:0.66s"><tspan fill="#79c0ff" font-weight="700"> PHASE 1 - Planning: build simulated FCRM estate + risk &amp; control matrix</tspan></text>
+<text class="l" x="20" y="123" xml:space="preserve" style="animation-delay:0.84s"><tspan fill="#c9d1d9">  Customers: 423  Transactions: 6023  Watchlist: 15 (fictional)  pacs.008 messages: 40  Contr...</tspan></text>
+<text class="l" x="20" y="144" xml:space="preserve" style="animation-delay:1.02s"><tspan fill="#79c0ff" font-weight="700"> PHASE 2 - Fieldwork (baseline): TOD + TOE over every control</tspan></text>
+<text class="l" x="20" y="165" xml:space="preserve" style="animation-delay:1.20s"><tspan fill="#79c0ff" font-weight="700"> PHASE 3 - Findings, root cause and escalation</tspan></text>
+<text class="l" x="20" y="186" xml:space="preserve" style="animation-delay:1.38s"><tspan fill="#79c0ff" font-weight="700"> PHASE 4 - Management remediation and finding follow-up (retest)</tspan></text>
+<text class="l" x="20" y="207" xml:space="preserve" style="animation-delay:1.56s"><tspan fill="#79c0ff" font-weight="700"> PHASE 5 - Quality: tester toolkit self-tests</tspan></text>
+<text class="l" x="20" y="228" xml:space="preserve" style="animation-delay:1.74s"><tspan fill="#79c0ff" font-weight="700"> PHASE 6 - Cloud readiness</tspan></text>
+<text class="l" x="20" y="249" xml:space="preserve" style="animation-delay:1.92s"><tspan fill="#79c0ff" font-weight="700"> PHASE 7 - Reporting and requirements checklist</tspan></text>
+<text class="l" x="20" y="270" xml:space="preserve" style="animation-delay:2.10s"><tspan fill="#3fb950">  [PASS   ] Execute design effectiveness testing (TOD)</tspan></text>
+<text class="l" x="20" y="291" xml:space="preserve" style="animation-delay:2.28s"><tspan fill="#3fb950">  [PASS   ] Execute operating effectiveness testing (TOE)</tspan></text>
+<text class="l" x="20" y="312" xml:space="preserve" style="animation-delay:2.46s"><tspan fill="#3fb950">  [PASS   ] Key FCRM technology: transaction monitoring</tspan></text>
+<text class="l" x="20" y="333" xml:space="preserve" style="animation-delay:2.64s"><tspan fill="#3fb950">  [PASS   ] Key FCRM technology: name screening</tspan></text>
+<text class="l" x="20" y="354" xml:space="preserve" style="animation-delay:2.82s"><tspan fill="#3fb950">  [PASS   ] Key FCRM technology: client risk rating</tspan></text>
+<text class="l" x="20" y="375" xml:space="preserve" style="animation-delay:3.00s"><tspan fill="#3fb950">  [PASS   ] Key FCRM technology: reporting</tspan></text>
+<text class="l" x="20" y="396" xml:space="preserve" style="animation-delay:3.18s"><tspan fill="#3fb950">  [PASS   ] AML/ATF, Sanctions and ABAC controls</tspan></text>
+<text class="l" x="20" y="417" xml:space="preserve" style="animation-delay:3.36s"><tspan fill="#3fb950">  [PASS   ] Comprehend written codes/macros</tspan></text>
+<text class="l" x="20" y="438" xml:space="preserve" style="animation-delay:3.54s"><tspan fill="#3fb950">  [PASS   ] Develop scripts to query in SQL</tspan></text>
+<text class="l" x="20" y="459" xml:space="preserve" style="animation-delay:3.72s"><tspan fill="#6e7681">... (13 more lines)</tspan></text>
+<text class="l" x="20" y="480" xml:space="preserve" style="animation-delay:3.90s"><tspan fill="#3fb950">  [PASS   ] Develop reporting, analysis and assessments</tspan></text>
+<text class="l" x="20" y="501" xml:space="preserve" style="animation-delay:4.08s"><tspan fill="#3fb950">  [PASS   ] Prioritize workload and meet timelines</tspan></text>
+<text class="l" x="20" y="522" xml:space="preserve" style="animation-delay:4.26s"><tspan fill="#3fb950">  [PASS   ] IT General Controls and control testing</tspan></text>
+<text class="l" x="20" y="543" xml:space="preserve" style="animation-delay:4.44s"><tspan fill="#3fb950">  [PASS   ] AML/ATF, Sanctions, Audit or control-testing approach</tspan></text>
+<text class="l" x="20" y="564" xml:space="preserve" style="animation-delay:4.62s"><tspan fill="#3fb950">  [PASS   ] Tester toolkit is itself tested</tspan></text>
+<text class="l" x="20" y="585" xml:space="preserve" style="animation-delay:4.80s"><tspan fill="#3fb950">  Finished in 1.3s - checklist: 27 PASS, 0 PENDING, 0 FAIL</tspan></text>
+<text x="960" y="632" text-anchor="end" fill="#6e7681" font-size="11">Recorded by GitHub Actions · 2026-12-10 06:44 UTC</text>
+</svg>
