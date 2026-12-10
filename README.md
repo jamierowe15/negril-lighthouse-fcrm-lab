@@ -1,3 +1,5 @@
+<a id="readme-top"></a>
+
 # Negril Lighthouse FCRM Control Testing Lab
 
 [![Lab run](https://github.com/jamierowe15/negril-lighthouse-fcrm-lab/actions/workflows/negril-lighthouse-lab.yml/badge.svg)](https://github.com/jamierowe15/negril-lighthouse-fcrm-lab/actions/workflows/negril-lighthouse-lab.yml)
@@ -12,7 +14,22 @@ and payment screening, client risk rating, regulatory reporting, FIU alert dispo
 It's named after the Negril Lighthouse in Jamaica. Monitoring and screening controls are a bank's lighthouse: if the light
 goes out, nobody notices until something runs aground. This lab checks that the light is on.
 
-## Quick start
+<!-- polish:toc:start -->
+## 📑 Contents
+
+- [Quick start](#-quick-start)
+- [The engagement, end to end](#-the-engagement-end-to-end)
+- [Controls tested](#-controls-tested)
+- [What the lab finds](#-what-the-lab-finds)
+- [Workpapers produced](#-workpapers-produced)
+- [Options](#-options)
+- [Skills demonstrated](#-skills-demonstrated)
+- [Author](#-author)
+- [Roadmap](#-roadmap)
+- [License](#-license)
+<!-- polish:toc:end -->
+
+## 🚀 Quick start
 ```powershell
 # Windows PowerShell / WSL / macOS / Linux - Python 3.8+, standard library only
 python negril_lighthouse_fcrm_lab.py
@@ -21,7 +38,7 @@ It runs in about one second, prints every test result, and writes a full set of 
 It also runs in the cloud on every push through **GitHub Actions**. Open the **Actions** tab and download the
 `negril-lighthouse-workpapers` artifact.
 
-## The engagement, end to end
+## 🔹 The engagement, end to end
 | Phase | What happens |
 |---|---|
 | 1. Planning | Builds a simulated FCRM estate in SQLite: 423 clients, 6,000+ transactions, a fictional watchlist, 40 ISO 20022 `pacs.008` payments, users and entitlements, a change log, a gifts & entertainment register and a legacy Excel VBA macro. Writes the risk & control matrix. |
@@ -32,7 +49,7 @@ It also runs in the cloud on every push through **GitHub Actions**. Open the **A
 | 6. Cloud | Detects GitHub Actions or Azure Cloud Shell; the CI workflow publishes the workpapers as an artifact. |
 | 7. Reporting | Engagement report, results dashboard, memo to control partners and a requirements checklist. |
 
-## Controls tested
+## 🧪 Controls tested
 | ID | Area | Control | Criteria (modelled on) |
 |---|---|---|---|
 | TM-01 | Transaction monitoring | Large cash of CAD 10,000+ flagged for LCTR | PCMLTFR / FINTRAC LCTR |
@@ -51,7 +68,7 @@ It also runs in the cloud on every push through **GitHub Actions**. Open the **A
 | ITGC-02 | ITGC - change | Approved, independent ticket before any rule change | ITGC standard |
 | CODE-01 | End-user computing | Legacy VBA macro read, parsed and re-performed in Python | LCTR |
 
-## What the lab finds
+## 🔹 What the lab finds
 The simulated platform has realistic defects seeded in it. The baseline test run raises **16 findings (9 High)**, for example:
 - A large-cash rule that misses deposits of **exactly** CAD 10,000. It traces back to an **unapproved configuration change**.
 - A 24-hour rule that groups by calendar day, so structuring split across midnight gets through.
@@ -62,7 +79,7 @@ The simulated platform has realistic defects seeded in it. The baseline test run
 After remediation and retest, **14 findings close as validated**. Two stay open on management action plans, because
 historical late filings and missed approvals can't be undone.
 
-## Workpapers produced
+## 🔹 Workpapers produced
 ```
 negril_workpapers/
   engagement_report.md          executive summary, dashboard, findings, escalations, control-partner memo
@@ -76,14 +93,14 @@ negril_workpapers/
   results.json  self_tests.txt
 ```
 
-## Options
+## 🔹 Options
 ```
 python negril_lighthouse_fcrm_lab.py --out my_folder   # choose the workpaper folder
 python negril_lighthouse_fcrm_lab.py --seed 7          # different simulated data
 python negril_lighthouse_fcrm_lab.py --init-repo       # write README, .gitignore and the CI workflow
 ```
 
-## Skills demonstrated
+## 🖼️ Skills demonstrated
 **SQL:** self-joins for rolling windows, CTEs for FX conversion, population-to-report reconciliations |
 **Python:** XML and VBA parsing, fuzzy matching, analytics, unittest |
 **Control testing:** TOD/TOE, sampling, re-performance, root cause, finding follow-up |
@@ -92,8 +109,25 @@ python negril_lighthouse_fcrm_lab.py --init-repo       # write README, .gitignor
 **ABAC** | **ITGC:** access, SoD, change management |
 **Cloud:** GitHub Actions
 
-## Author
+## 👤 Author
 **Jamie Rowe** - [github.com/jamierowe15](https://github.com/jamierowe15)
 
 > All data, names and watchlist entries are fictional. Thresholds are modelled on Canadian rules for learning only.
 > This project is not affiliated with any financial institution or regulator.
+
+<!-- polish:roadmap -->
+## 🗺️ Roadmap
+
+- [ ] Scheduled pipeline runs with alerts
+- [ ] Dashboard of results and exceptions
+- [ ] More data-quality rules
+
+## 📄 License
+
+[MIT](LICENSE) © 2026 Jamie Rowe
+
+<!-- polish:footer:start -->
+---
+
+<p align="center">Built by <a href="https://github.com/jamierowe15">Jamie Rowe</a> · <a href="https://github.com/jamierowe15?tab=repositories">More projects</a> · <a href="#readme-top">Back to top ↑</a></p>
+<!-- polish:footer:end -->
